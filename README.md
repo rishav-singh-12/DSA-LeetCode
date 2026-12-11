@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/rishavsingh10a-sys/DSA-LeetCode/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/rishavsingh10a-sys/DSA-LeetCode/tree/master/0009-palindrome-number) |
 | [0043-multiply-strings](https://github.com/rishavsingh10a-sys/DSA-LeetCode/tree/master/0043-multiply-strings) |
+| [0050-powx-n](https://github.com/rishavsingh10a-sys/DSA-LeetCode/tree/master/0050-powx-n) |
 | [0202-happy-number](https://github.com/rishavsingh10a-sys/DSA-LeetCode/tree/master/0202-happy-number) |
 | [0292-nim-game](https://github.com/rishavsingh10a-sys/DSA-LeetCode/tree/master/0292-nim-game) |
 | [1185-day-of-the-week](https://github.com/rishavsingh10a-sys/DSA-LeetCode/tree/master/1185-day-of-the-week) |
@@ -314,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/rishavsingh10a-sys/DSA-LeetCode/tree/master/0050-powx-n) |
 | [0203-remove-linked-list-elements](https://github.com/rishavsingh10a-sys/DSA-LeetCode/tree/master/0203-remove-linked-list-elements) |
 ## Bracket Sequences
 |  |
